@@ -1,0 +1,50 @@
+{
+  "job_id": "JOB-2026-001",
+  "title": "Software Developer Intern",
+  "department": "PT Beskor",
+  "employment_type": "Magang",
+  "location": "Solo",
+  "status": "open",
+  "summary": "",
+  "responsibilities": [
+    "Support frontend development tasks using modern web technologies",
+    "Collaborate with the development team to build responsive user interfaces",
+    "Assist in debugging and troubleshooting web applications",
+    "Learn and apply industry best practices in code development",
+    "Contribute to maintainable and scalable codebases",
+    "Participate in code reviews and team meetings",
+    "Help implement UI/UX designs across browser platforms"
+  ],
+  "requirements": [
+    "Pursuing a degree in Computer Science or related field",
+    "Basic knowledge of web markup and styling",
+    "Eagerness to learn and apply new technologies",
+    "0-6 months of hands-on experience with web technologies",
+    "Familiarity with at least one JavaScript framework",
+    "Participation in student projects or coding bootcamps",
+    "Contribution to open-source or personal GitHub projects",
+    "Understanding of responsive design principles",
+    "Basic web page development projects",
+    "Simple interface prototypes or portfolio pieces",
+    "Framework-based mini-projects using React/Vue/Angular",
+    "UI clone coding challenges",
+    "Debugging and testing small web applications"
+  ],
+  "skills_required": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "vue",
+    "git",
+    "api",
+    "testing",
+    "debugging",
+    "responsive"
+  ],
+  "skills_preferred": [],
+  "experience_min_years": 0,
+  "education_min": "-",
+  "created_at": "2026-10-23T00:19:58+07:00",
+  "updated_at": "2026-10-23T00:19:58+07:00"
+}

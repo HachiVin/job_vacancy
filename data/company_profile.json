@@ -1,0 +1,36 @@
+{
+  "company_name": "PT. Solusi Digital Nusantara",
+  "company_narrative": "",
+  "company_values": [
+    {
+      "id": "val_01",
+      "name": "Integritas",
+      "description": "Melakukan segala pekerjaan dan interaksi dengan standar kejujuran dan etika tertinggi, memastikan transparansi dan kepercayaan.",
+      "weight": 20
+    },
+    {
+      "id": "val_02",
+      "name": "Inovasi Berkelanjutan",
+      "description": "Secara aktif mencari ide-ide baru dan menerapkan solusi kreatif untuk memecahkan masalah, serta berkomitmen pada peningkatan proses yang tiada henti.",
+      "weight": 20
+    },
+    {
+      "id": "val_03",
+      "name": "Fokus Hasil",
+      "description": "Berorientasi pada pencapaian tujuan yang terukur dan memberikan nilai nyata bagi klien, tidak hanya berfokus pada aktivitas saja.",
+      "weight": 20
+    },
+    {
+      "id": "val_04",
+      "name": "Kolaborasi Tim",
+      "description": "Bekerja bersama melintasi batas fungsi dan peran, saling mendukung dan berbagi pengetahuan untuk mencapai sukses kolektif.",
+      "weight": 20
+    },
+    {
+      "id": "val_05",
+      "name": "Kepemilikan",
+      "description": "Setiap karyawan mengambil tanggung jawab penuh atas tugas dan proyek mereka (ownership), bertindak layaknya pemilik perusahaan.",
+      "weight": 20
+    }
+  ]
+}

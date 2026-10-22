@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Candidate data written by the app (CVs are personal data)
+data/uploads/
+data/analysis_results/
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/

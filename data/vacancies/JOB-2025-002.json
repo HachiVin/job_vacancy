@@ -1,0 +1,38 @@
+{
+  "job_id": "JOB-2025-002",
+  "title": "Data Analyst Intern",
+  "department": "-",
+  "employment_type": "Magang",
+  "location": "JAKARTA SELATAN, DKI JAKARTA",
+  "status": "open",
+  "summary": "",
+  "responsibilities": [
+    "Melakukan pengumpulan dan pembersihan data dari berbagai sumber",
+    "Membuat laporan visualisasi data untuk mendukung keputusan bisnis",
+    "Berkolaborasi dengan tim marketing dan produk untuk insight berbasis data",
+    "Menyajikan hasil analisis dalam bentuk dashboard dan presentasi"
+  ],
+  "requirements": [
+    "Mahasiswa semester akhir atau fresh graduate dari jurusan terkait",
+    "Menguasai Python, SQL, dan Excel untuk analisis data",
+    "Familiar dengan tools visualisasi (Tableau, Power BI)",
+    "Teliti, analitis, dan mampu bekerja mandiri",
+    "Pendidikan minimal: S1",
+    "Jurusan: Statistik, Informatika, Matematika",
+    "Pengalaman: Fresh Graduate",
+    "MBTI",
+    "Analytical Test"
+  ],
+  "skills_required": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Tableau",
+    "Power BI"
+  ],
+  "skills_preferred": [],
+  "experience_min_years": 0,
+  "education_min": "S1",
+  "created_at": "2025-10-03T09:20:00+00:00",
+  "updated_at": "2025-10-03T09:20:00+00:00"
+}
